@@ -1,0 +1,11 @@
+{
+  "name": "guitarra-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aprende guitarra: afinador por micrófono, acordes con cámara (IA), lecciones y canciones. 100% en el navegador, gratis.",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve -l 8000"
+  }
+}

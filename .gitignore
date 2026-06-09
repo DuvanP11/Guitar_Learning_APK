@@ -1,0 +1,14 @@
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+*.code-workspace
+
+# Node / herramientas futuras (Capacitor, etc.)
+node_modules/
+dist/
+.cache/

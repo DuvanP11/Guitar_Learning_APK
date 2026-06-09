@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Aprende Guitarra">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a4c"/>
+      <stop offset="1" stop-color="#a8381a"/>
+    </linearGradient>
+    <linearGradient id="pick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7ef"/>
+      <stop offset="1" stop-color="#ffd9c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <!-- púa de guitarra -->
+  <path d="M256 128
+           C 334 128 374 174 374 236
+           C 374 314 300 392 256 408
+           C 212 392 138 314 138 236
+           C 138 174 178 128 256 128 Z"
+        fill="url(#pick)"/>
+  <!-- cuerdas -->
+  <g stroke="#a8381a" stroke-width="7" opacity="0.5" stroke-linecap="round">
+    <line x1="214" y1="182" x2="214" y2="330"/>
+    <line x1="256" y1="170" x2="256" y2="344"/>
+    <line x1="298" y1="182" x2="298" y2="330"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "Aprende Guitarra",
+  "short_name": "Guitarra",
+  "description": "Afinador por micrófono, acordes con cámara, lecciones y canciones. Aprende guitarra gratis.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#15110d",
+  "theme_color": "#15110d",
+  "lang": "es",
+  "categories": ["education", "music"],
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
